@@ -170,7 +170,7 @@ useEffect(() => {
 
     return value;
   }
-  const WAVE_SPEED = 0.00038;
+  const WAVE_SPEED = 0.00010;
 const NOISE_SCALE = 0.18;
 const NOISE_TIME_SCALE = 0.00022;
 // const FLICKER_CHANCE = 0.0018;
@@ -208,7 +208,7 @@ function getOpacity(
     col - waveFront + noiseVal * 5.5;
 
   const rampWidth =
-    3.5 + noiseVal * 2;
+    8 + noiseVal * 2;
 
   let base = 0;
 
